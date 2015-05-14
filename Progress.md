@@ -1,8 +1,8 @@
 #xml-rs
 
 * May 13, 2015
- * 858e5798551e6134b5616b593f5fb2fa82653346
- * frewsxcv
+ * @frewsxcv
+ * https://github.com/netvl/xml-rs/commit/858e5798551e6134b5616b593f5fb2fa82653346
  * https://github.com/netvl/xml-rs/issues/93
  * Ended with a bug, didn't finish fuzzing
 
