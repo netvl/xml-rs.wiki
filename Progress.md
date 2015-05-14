@@ -2,9 +2,9 @@
 
 * May 13, 2015
  * @frewsxcv
- * https://github.com/netvl/xml-rs/commit/858e5798551e6134b5616b593f5fb2fa82653346
- * https://github.com/netvl/xml-rs/issues/93
+ * commit hash: 858e5798551e6134b5616b593f5fb2fa82653346
  * Ended with a bug, didn't finish fuzzing
+ * https://github.com/netvl/xml-rs/issues/93
 
 ```rust
 #![feature(plugin)]
