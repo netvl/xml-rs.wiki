@@ -12,6 +12,8 @@
  * Ended with a bug, didn't finish fuzzing
  * https://github.com/netvl/xml-rs/issues/93
 
+### Code
+
 ```rust
 #![feature(plugin)]
 #![plugin(afl_coverage_plugin)]
@@ -31,4 +33,11 @@ fn main() {
         let _: Vec<_> = reader.events().collect();
     }
 }
+```
+
+### Input
+
+```
+<![<CDATA[C%Ada b="c":]]]>
+<a b="c">d</a>
 ```
