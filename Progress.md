@@ -1,8 +1,10 @@
 #xml-rs
 
-* frewsxcv
- * May 13, 2015
-  * Ended with a bug, didn't finish fuzzing
+* May 13, 2015
+ * 858e5798551e6134b5616b593f5fb2fa82653346
+ * frewsxcv
+ * https://github.com/netvl/xml-rs/issues/93
+ * Ended with a bug, didn't finish fuzzing
 
 ```rust
 #![feature(plugin)]
