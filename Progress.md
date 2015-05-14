@@ -2,7 +2,7 @@
 
 * frewsxcv
  * May 13, 2015
-  * Ended with a bug, didn't finish
+  * Ended with a bug, didn't finish fuzzing
 
 ```rust
 #![feature(plugin)]
